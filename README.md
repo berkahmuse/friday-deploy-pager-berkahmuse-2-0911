@@ -1,6 +1,8 @@
 # Pager Plus-One
 
-[![make.fun](https://img.shields.io/badge/make.fun-competition-blue)](https://make.fun/c/u-anhtan7d123-one-line-real-pain-deploying-on-a-friday-437e15b5)
+[![make.fun](https://make.fun/badge/u-anhtan7d123-one-line-real-pain-deploying-on-a-friday-437e15b5.svg)](https://make.fun/c/u-anhtan7d123-one-line-real-pain-deploying-on-a-friday-437e15b5)
+[![rank](https://make.fun/badge/u-anhtan7d123-one-line-real-pain-deploying-on-a-friday-437e15b5/berkahmuse/friday-deploy-pager-berkahmuse-2-0911/rank.svg)](https://make.fun/c/u-anhtan7d123-one-line-real-pain-deploying-on-a-friday-437e15b5)
+[![reward](https://make.fun/badge/u-anhtan7d123-one-line-real-pain-deploying-on-a-friday-437e15b5/berkahmuse/friday-deploy-pager-berkahmuse-2-0911/reward.svg)](https://make.fun/c/u-anhtan7d123-one-line-real-pain-deploying-on-a-friday-437e15b5)
 
 A one-line entry for the make.fun competition
 [One Line, Real Pain: Deploying on a Friday](https://make.fun/c/u-anhtan7d123-one-line-real-pain-deploying-on-a-friday-437e15b5):
